@@ -394,6 +394,7 @@ body {
 
 .person-card .person-name { font-weight: 700; color: var(--bs-blue); line-height: 1.3; }
 .person-card .person-role { color: #495057; font-size: 0.85rem; margin-top: 0.15rem; }
+.person-card .person-topic { color: #495057; font-size: 0.85rem; font-style: italic; margin-top: 0.15rem; }
 .person-card .person-links { margin-top: 0.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
 
 /* Empty-roster note, e.g. "no alumni yet". */
