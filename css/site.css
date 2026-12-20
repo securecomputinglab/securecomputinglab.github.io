@@ -362,6 +362,27 @@ body {
     gap: 0.75rem;
 }
 
+/* PI beside the students, separated by a light rule. The PI keeps the left column
+   as the student grid wraps; on narrow screens they stack and the rule goes flat. */
+.people-row {
+    display: grid;
+    grid-template-columns: minmax(230px, 1fr) 3fr;
+    gap: 1.25rem;
+}
+.people-row > .people-grid {
+    border-left: 1px solid #ced4da;
+    padding-left: 1.25rem;
+}
+@media (max-width: 767.98px) {
+    .people-row { grid-template-columns: 1fr; }
+    .people-row > .people-grid {
+        border-left: 0;
+        padding-left: 0;
+        border-top: 1px solid #ced4da;
+        padding-top: 1.25rem;
+    }
+}
+
 .person-card {
     background: #fff;
     border: 1px solid #dee2e6;
